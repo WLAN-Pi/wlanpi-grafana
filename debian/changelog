@@ -1,3 +1,10 @@
+wlanpi-grafana (1.1.6) unstable; urgency=medium
+
+  * Add debian/copyright, installed as
+    /usr/share/doc/wlanpi-grafana/copyright.
+
+ -- Josh Schmelzle <josh@joshschmelzle.com>  Wed, 02 Dec 2026 22:58:00 -0500
+
 wlanpi-grafana (1.1.5) unstable; urgency=medium
 
   * Scan through wlanpi-core instead of nlscan-lp. Each scanner stream
